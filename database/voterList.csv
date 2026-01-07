@@ -1,0 +1,14 @@
+,voter_id,Name,Gender,Zone,City,Passw,hasVoted
+0,10001,Deep,Male,West,Gandhinagar,abcd,0
+1,10002,Prachi,Female,South,Surat,abcd,0
+2,10003,Het,Male,East,Surat,abcd,0
+3,10004,Shivanshi,Female,East,Gandhinagar,abcd,0
+4,10005,Dev,Male,North,Ahmedabad,abcd,0
+5,10006,Sahil Talape,Male,B,Pune,1234,1
+6,10007,Dean Ambrose,Male,West,Mumbai,1234,1
+7,10008,Sachin Botkule,Male,East,Pune,1234,1
+8,10009,Ajit Chavan,Male,West,Satara,1234,1
+9,10010,Amit Ingle,Male,West,Delhi,1234,1
+10,10011,Vaibhav,Male,East,Pune,1234,1
+11,10012,Dean Ambrose,Male,South,Pune,1234,1
+12,10013,Sachin Botkule,Male,West,Pune,1234,1
